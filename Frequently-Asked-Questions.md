@@ -1,6 +1,6 @@
 **1. How do I get involved and stay up to date besides checking in on this Git?**
 
-The project devs also maintain a ('user forum' [link:forum]) that has fairly comprehensive updates, guides, build info, and additional info for community members. Also, check out ('External Resources' [link:wiki]) for more community resources and meeting spaces.
+The project devs also maintain a ('user forum' [link:forum]) that has fairly comprehensive updates, guides, build info, and additional info for community members. Also, check out [the External Resources page](https://github.com/insurgent-industry/GGFlex/wiki/External-Resources) for more community resources and meeting spaces.
 
 **2. The project outline say that there are 'several variances' from the production Ghost Gunner. Besides the frame, spindle choice, and 3D printed parts, are there any other changes?**
 
@@ -8,7 +8,7 @@ Yes. The X-axis has been moved approximately 12mm downward to account for the ce
 
 **3. Will the FLEX run DDCut?**
 
-Yes and no. The FLEX is technically only a hardware solution and the basic implementation of the project does not contain the controller required to actually translate G-code to the pulses that drive the motors. Since the proliferation of the Arduino IDE and wider Open Source ecosystem in the early 2010's, these controllers have become increasingly varied. If a user wishes to run DDCut as their 'PC Host Software', there are specific forks of the FLEX project that will allow them to select and integrate the proper controller. See ('DDCut Integration' [link:wiki]) for more details.
+Yes and no. The FLEX is technically only a hardware solution and the basic implementation of the project does not contain the controller required to actually translate G-code to the pulses that drive the motors. Since the proliferation of the Arduino IDE and wider Open Source ecosystem in the early 2010's, these controllers have become increasingly varied. If a user wishes to run DDCut as their 'PC Host Software', there are specific forks of the FLEX project that will allow them to select and integrate the proper controller. See [DDcut Integration](https://github.com/insurgent-industry/GGFlex/wiki/DDCut-Integration) for more details.
 
 **4. Why doesn't the project include a DDCut compatible controller by default?**
 
@@ -16,7 +16,7 @@ The original GG1 and GG2 controllers are somewhat outdated, while the current pr
 
 **5. It sounds like you're trying to discredit, criticize, or compete with DD's projects and products...**
 
-Not at all! DD pioneered the first and best implementation of this CNC machining concept, and we have the utmost respect for their initial development and contributions to the community in making their machine Open Source Hardware. However, as Open Source Hardware, that development is open to community modification and input. Arising from a variety of changes to this community over the last few years, we saw some necessity in making a version of the GG that can be assembled from more readily available and modular parts. DD's implementation remains the most immediate, hassle-free method of getting a working machine going. The FLEX is more of an insurance policy that the underlying technology can never be completely erased because it is more widely decentralized and accessible to folks who may not always have access to DD's excellent factory products.
+Not at all! DD pioneered the first and best implementation of this CNC machining concept, and we have the utmost respect for their initial development and contributions to the community in making their machine Open Source Hardware. However, as Open Source Hardware, that development is open to community modification and input. In light of some changes to this community in the last few years, we saw a necessity in making a version of the GG that can be assembled from more readily available and modular parts. DD's implementation remains the most immediate, hassle-free method of getting a working machine going. The FLEX is more of an insurance policy that the underlying technology can never be completely erased because it is more widely decentralized and accessible to folks who may not always have access to DD's excellent factory products.
 
 **6. Did you just imply that the FLEX involves some hassles?...**
 
@@ -36,7 +36,7 @@ The FLEX frame and motion components are rigid enough to machine mild steel in l
 
 **10. Where do I find job files and ready-to-run G-code?**
 
-The only job files we will include with the official distribution of the FLEX are for manufacturing parts used in the FLEX itself. This concept is one of the main development goals of the project – bringing it into compliance with ('RepRap community standards' [link:RepRap]). Outside of that, the community forums and various file hosting sites are excellent sources; check out ('External Resources' [link:wiki]) for links to the biggest current repositories.
+The only job files we will include with the official distribution of the FLEX are for manufacturing parts used in the FLEX itself. This concept is one of the main development goals of the project – bringing it into compliance with [the RepRap hardware standards](https://reprap.org/wiki/RepRap). Outside of that, the community forums and various file hosting sites are excellent sources; check out [External Resources](https://github.com/insurgent-industry/GGFlex/wiki/External-Resources) for links to the biggest current repositories.
 
 **11. You also mentioned laser engraving, fused filament 3D printing, and grinding?**
 
@@ -44,15 +44,15 @@ Yes; another of the reasons we haven't included an official controller implement
 
 **12. Okay, I'm setting up my own controller of preference. Where do I find the configs and parameters?**
 
-Depending on the firmware you're using, you may need to modify it yourself. If the board is a common choice and configurations are available, they will be listed at ('Soft Configuration' [link:wiki]). Otherwise, software parameters will be listed on that same page, while mechanical parameters will be listed at ('Specifications' [link:wiki])
+Depending on the firmware you're using, you may need to modify it yourself. If the board is a common choice and configurations are available, they will be listed at [Soft Configuration](https://github.com/insurgent-industry/GGFlex/wiki/Soft-Configuration). Otherwise, software parameters are listed on that same page, while mechanical parameters will be listed at [Specifications](https://github.com/insurgent-industry/GGFlex/wiki/Specifications).
 
 **13. What's the build envelope of the machine?**
 
-Check out ('Specifications' [link:wiki]).
+Check out [Specifications](https://github.com/insurgent-industry/GGFlex/wiki/Specifications).
 
 **14. You say that the build envelope can be increased, how is that done?**
 
-Because the FLEX is built of aluminum extrusion and commonly available motion components, it is... well... flexible. Users can swap in longer extrusion lengths, linear motion shafts, and ballscrew units to increase the size of the X and Y axes with minimal hassle. Check out ('Upgrading' [link:wiki]) for recommended maximums and common swaps.
+Because the FLEX is built of aluminum extrusion and commonly available motion components, it is... well... flexible. Users can swap in longer extrusion lengths, linear motion shafts, and ballscrew units to increase the size of the X and Y axes with minimal hassle. Look at [Upgrading](https://github.com/insurgent-industry/GGFlex/wiki/Upgrading) for recommended maximums and common swaps.
 
 **15. I'm milling aluminum and something tells me that the chips being thrown into the ballscrew assemblies aren't a good thing...**
 
@@ -60,7 +60,7 @@ Well, you're not wrong. If you're only milling a few pieces here and there, vacu
 
 **16. The DD machines have those shields as the stock option!**
 
-Yup, as mentioned above, theirs is the more hassle-free and quality option. Our is the cheap, accessible, and modular one. That modularity means the shields are available though, and fairly straightforward parts to print...
+Yup, as mentioned above, theirs is the more hassle-free and quality option. Ours is the cheap, accessible, and modular one. That modularity means the shields are available though, and fairly straightforward parts to print...
 
 **17. How can I make suggestions for future development?**
 
@@ -68,8 +68,8 @@ Contact one of our devs directly, start a poll on a user or community forum, do 
 
 **18. How do I become a dev?**
 
-Contact ('insurgent-industry' [link:prof]) directly. Be prepared to offer up a resume or portfolio of other work within manufacturing, tech, and open source circles if you haven't been active in related development or community fora for the project.
+Contact [insurgent-industry](https://github.com/insurgent-industry) directly. Be prepared to offer up a resume or portfolio of other work within manufacturing, tech, and open source circles if you haven't been active in related development or community fora for the project.
 
 **19. What is the best source for hardware?**
 
-While we don't allow advertising or promotion or general favoritism when it comes to sourcing parts, our one exception is ('EEM-LLC' [link:Prof]), who was our lead mechanical dev in initial phases of the project and does this sort of stuff as his day job. He is a contractual consultant who maintains a small storefront selling robotics and automation parts, and he has been an incredible resource throughout development. If you get the chance we highly encourage you to support his business, as it indirectly yet greatly helps our community.
+While we don't allow advertising or promotion or general favoritism when it comes to sourcing parts, our one exception is [EEM-LLC](https://github.com/EEMLLC), who was our lead mechanical dev in initial phases of the project and does this sort of stuff as his day job. He is a contractual consultant who maintains a small storefront selling robotics and automation parts, and he has been an incredible resource throughout development. If you get the chance we encourage you to support his business as it indirectly yet greatly helps our community.
