@@ -1,7 +1,7 @@
 # INCREASING BUILD VOLUME
 The X and Y Axes may be upgraded in size with no modifications to framing and complex components other than corresponding mechanical parts.
 Each swap or upgrade of an axis requires a longer length each of extrusion, linear shafting, and ballscrew assembly.
-Because ballscrew assembles with BK10 end finish are most commonly and cheaply sourced in 50mm increments, that is the increment we will be assuming here as well.
+Because ballscrew assembles with BK10 end finish are most commonly and cheaply sourced in 50mm increments, that is typically the increment that is best to work with for increasing dimensions.
 
 **The X Axis:**<br>
 X-travel - 60mm standard to a maximum recommended travel of 260mm modified<br>
