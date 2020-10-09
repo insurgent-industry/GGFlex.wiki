@@ -9,4 +9,4 @@ The Ghost Gunner FLEX community is pursuing multiple development goals. Leveragi
 [Frequently Asked Questions](https://github.com/insurgent-industry/GGFlex/wiki/Frequently-Asked-Questions) - Answers to common questions <br>
 [The Bill of Materials](https://github.com/insurgent-industry/GGFlex/wiki/Bill-of-Materials) - The current version's bill of materials in plain text <br>
 [Assembly TXT](https://github.com/insurgent-industry/GGFlex/wiki/Assembly-Guide) - The current version's build instructions and parts list in plain text <br>
-[Assembly PDF](/Media/PDF) - The current version's build instructions in PDF format <br>
+[Assembly PDF](https://github.com/insurgent-industry/GGFlex/Media/PDF) - The current version's build instructions in PDF format <br>
